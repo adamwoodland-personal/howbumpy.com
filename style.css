@@ -33,6 +33,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .top, main, .foot { max-width: 680px; margin: 0 auto; padding: 0 16px; }
 .top { padding-top: 20px; }
 .top h1 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1.6rem; letter-spacing: -0.01em; }
+/* The H1 says what the page is as well as its name (SEO batch 2, 2026-11-27): the name, then a small second line. */
+.h1-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.15; }
+.h1-sub { font-size: 0.95rem; font-weight: 400; letter-spacing: 0; color: var(--muted); }
 .tag { margin: 6px 0 8px; color: var(--muted); }
 .scope { margin: 0 0 16px; padding: 8px 12px; border-left: 3px solid var(--b2); background: var(--card); border-radius: 6px; font-size: 0.9rem; color: var(--muted); }
 body.recording .scope { display: none; }
@@ -135,6 +138,7 @@ body.recording .scope { display: none; }
 
 .foot { padding-bottom: 28px; color: var(--muted); font-size: 0.9rem; text-align: center; }
 .foot p { margin: 4px 0; }
+.foot a, .sheet-foot a { display: inline-block; padding: 3px 0; } /* 24 px tap targets */
 
 body.recording .about, body.recording .foot { display: none; }
 
@@ -153,6 +157,7 @@ body.recording .about, body.recording .foot { display: none; }
   .top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .top h1 { font-size: 1.12rem; gap: 8px; min-width: 0; white-space: nowrap; }
   .top h1 img { width: 26px; height: 26px; }
+  .h1-sub { font-size: 0.72rem; overflow: hidden; text-overflow: ellipsis; }
   .tag { display: none; }
   .scope { margin: 8px 0 10px; padding: 6px 10px; font-size: 0.78rem; line-height: 1.35; }
   .top-btns { display: flex; flex: none; gap: 6px; }

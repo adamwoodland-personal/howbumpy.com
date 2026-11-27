@@ -8,10 +8,13 @@
 //  - Images/icons: CACHE-FIRST.
 //  - Bump CACHE on deploys that change any precached file (activate deletes
 //    every other cache version).
-const CACHE = 'hb-v5';
+const CACHE = 'hb-v6';
+// "/" and folder URLs only, never ".../index.html": since 2026-11-27 those 301 to their folder, and a cached
+// redirect cannot be served for a navigation (Chromium refuses it), which would break the offline fallback below.
 const CORE = [
 	'/',
-	'/index.html',
+	'/bumpy-flight/',
+	'/guide.css',
 	'/style.css',
 	'/app.js',
 	'/comfort.js',
@@ -67,7 +70,7 @@ self.addEventListener('fetch', (e) => {
 				const hit = await caches.match(req, { ignoreSearch: req.mode === 'navigate' });
 				if (hit) return hit;
 				if (req.mode === 'navigate') {
-					const shell = await caches.match('/index.html');
+					const shell = await caches.match('/');
 					if (shell) return shell;
 				}
 				return Response.error();

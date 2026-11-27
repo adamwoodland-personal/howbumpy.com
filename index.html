@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How Bumpy? Ride comfort meter for trains, buses, cars and flights</title>
-<meta name="description" content="How bumpy was your train, bus, car or flight? Fix your phone in a holder for a live comfort gauge, the biggest jolts and a seasickness dose. Free and just for fun.">
+<title>How Bumpy? How bumpy was your train, bus, car or flight?</title>
+<meta name="description" content="Fix your phone in a holder on a train, bus, car or plane and see how bumpy the ride is: a live gauge, the biggest jolts and a verdict. Free and just for fun.">
 <link rel="canonical" href="https://howbumpy.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://howbumpy.com/">
@@ -42,6 +42,7 @@
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "image": "https://howbumpy.com/og-image.png",
+"screenshot": "https://howbumpy.com/img/howbumpy-sample-tram-report.jpg",
   "inLanguage": "en",
   "author": { "@type": "Person", "name": "Adam Woodland", "url": "https://adamwoodland.com/" }
 }
@@ -55,6 +56,10 @@
       "acceptedAnswer": { "@type": "Answer", "text": "Choose what you're riding and tap Start, then fix your phone in place within three seconds, for example in a phone holder or a seat-back pocket. Leave it there and tap Stop when you arrive. You get a verdict, a timeline of the ride, the biggest jolts and a seasickness dose." } },
     { "@type": "Question", "name": "Can I use it on a plane to see how bumpy the flight was?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tap Start and fix the phone in place, for example in the seat-back pocket or a holder on the tray table, following the crew's instructions for phones during take-off and landing. Once the page is open it keeps working in flight mode. Turbulence shows up as up-and-down and sideways shaking, the same as a rough road. It's just for fun: it can't tell you anything about how safe a flight is." } },
+    { "@type": "Question", "name": "Is it a turbulence app?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It doesn't forecast turbulence. It measures the ride you're on, any ride, from what your phone feels, in the browser with no app to install and no account. For flights, see how to measure a bumpy flight." } },
+    { "@type": "Question", "name": "Which seat is the smoothest?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Measure it and see: save rides from different seats with the phone in the same kind of spot, then sort your rides smoothest first. As a rule of thumb, the middle of a vehicle moves least, because it pitches nose up and nose down about its middle: on a plane, that's over the wings. The NHS gives similar advice for motion sickness: \"sit in the front of a car or in the middle of a boat\"." } },
     { "@type": "Question", "name": "Is it accurate?",
       "acceptedAnswer": { "@type": "Answer", "text": "It's a fun estimate. It weights the shaking with the comfort weightings from ISO 2631-1:1997, but a phone isn't a calibrated instrument, phones differ, and it measures one spot. It's best for comparing your own rides, with the same phone in the same spot." } },
     { "@type": "Question", "name": "Can I use it on a bike?",
@@ -70,14 +75,14 @@
 <body>
 <header class="top">
   <div class="top-row">
-    <h1><img src="favicon.svg" alt="" width="34" height="34"> How Bumpy?</h1>
+    <h1><img src="favicon.svg" alt="" width="34" height="34"> <span class="h1-text">How Bumpy? <span class="h1-sub">A ride comfort meter for your phone</span></span></h1>
     <!-- Phones: the saved rides and the explainer open as bottom sheets from here. -->
     <div class="top-btns ph-only">
       <button type="button" id="ridesBtn" class="pill" aria-haspopup="dialog" aria-controls="history" hidden>Rides <span id="ridesCount" class="count">0</span></button>
       <button type="button" id="infoBtn" class="pill round" aria-haspopup="dialog" aria-controls="about" aria-label="How it works" title="How it works"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v5.5M12 7.6v.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
     </div>
   </div>
-  <p class="tag">A ride comfort meter for trains, trams, buses, cars, bikes, planes and boats. Fix your phone in place and see.</p>
+  <p class="tag">For trains, trams, buses, cars, bikes, planes and boats. Fix your phone in place and see.</p>
   <p class="scope">Just for fun: it uses the comfort weightings from ISO 2631-1:1997, but a phone isn't a calibrated instrument and this isn't a certified measurement.</p>
 </header>
 
@@ -222,6 +227,10 @@
       <p>Choose what you're riding and tap Start, then fix your phone in place within three seconds, for example in a phone holder or a seat-back pocket. Leave it there and tap Stop when you arrive. You get a verdict, a timeline of the ride, the biggest jolts and a seasickness dose.</p>
       <h4>Can I use it on a plane to see how bumpy the flight was?</h4>
       <p>Yes. Tap Start and fix the phone in place, for example in the seat-back pocket or a holder on the tray table, following the crew's instructions for phones during take-off and landing. Once the page is open it keeps working in flight mode. Turbulence shows up as up-and-down and sideways shaking, the same as a rough road. It's just for fun: it can't tell you anything about how safe a flight is.</p>
+      <h4>Is it a turbulence app?</h4>
+      <p>It doesn't forecast turbulence. It measures the ride you're on, any ride, from what your phone feels, in the browser with no app to install and no account. For flights, see <a href="/bumpy-flight/">how to measure a bumpy flight</a>.</p>
+      <h4>Which seat is the smoothest?</h4>
+      <p>Measure it and see: save rides from different seats with the phone in the same kind of spot, then sort your rides smoothest first. As a rule of thumb, the middle of a vehicle moves least, because it pitches nose up and nose down about its middle: on a plane, that's over the wings. The NHS gives similar advice for motion sickness: "sit in the front of a car or in the middle of a boat".</p>
       <h4>Is it accurate?</h4>
       <p>It's a fun estimate. It weights the shaking with the comfort weightings from ISO 2631-1:1997, but a phone isn't a calibrated instrument, phones differ, and it measures one spot. It's best for comparing your own rides, with the same phone in the same spot.</p>
       <h4>Can I use it on a bike?</h4>
@@ -233,6 +242,7 @@
     </div>
     <!-- Phones hide the page footer, so its lines live here too. -->
     <div class="sheet-foot ph-only">
+      <p>Guide: <a href="/bumpy-flight/">How bumpy was your flight?</a></p>
       <p><a href="https://games.adamwoodland.com/">More tools at Adam's Arcade</a> · <a href="https://adamwoodland.com/">Made by Adam Woodland</a></p>
       <p class="note">Design, code and content developed with the assistance of AI (Anthropic Claude).</p>
     </div>
@@ -240,6 +250,7 @@
 </main>
 
 <footer class="foot wide-only">
+  <p>Guide: <a href="/bumpy-flight/">How bumpy was your flight?</a></p>
   <p><a href="https://games.adamwoodland.com/">More tools at Adam's Arcade</a> · <a href="https://adamwoodland.com/">Made by Adam Woodland</a></p>
   <p class="note">Design, code and content developed with the assistance of AI (Anthropic Claude).</p>
 </footer>

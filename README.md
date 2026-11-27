@@ -38,6 +38,7 @@ that runs entirely in the browser.
 `app.js` runs the sensor, the live gauge, the report, saved rides, the share card and the CSV.
 `ride-worker.js` works out a finished ride off the page's main thread, so a long ride doesn't freeze the screen.
 `sw.js` caches the app for offline use.
+`bumpy-flight/index.html` is a guide to measuring a flight (with `guide.css`, which `404.html` shares), and `img/` holds its screenshots of the app on a simulated flight.
 
 ## Privacy
 

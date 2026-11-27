@@ -6,6 +6,8 @@ How it works: the phone's motion sensor (the browser's devicemotion readings) is
 
 Output: a shareable 1080×1080 image card (which carries the "just for fun, not certified" line), a CSV of the resampled signals for a fresh ride, and a list of saved rides (up to 60) sortable smoothest or roughest first. A simulated sample tram ride shows the report on devices without a motion sensor.
 
+Which seat is smoothest: measure it and compare saved rides; as a rule of thumb the middle of a vehicle moves least (over the wings on a plane). It is not a turbulence forecast: it measures only the ride it is on.
+
 Privacy: everything is computed on the phone. Nothing is uploaded, no location is used, there are no cookies or analytics; saved rides stay in the browser's local storage. It is an installable PWA and works offline once opened.
 
 Technical: static files only (index.html, style.css, app.js, comfort.js for the maths, ride-worker.js to work out a finished ride off the page's main thread, sw.js), MIT-licensed, no build step, no backend.
@@ -13,6 +15,7 @@ Technical: static files only (index.html, style.css, app.js, comfort.js for the 
 ## Links
 
 - [How Bumpy?](https://howbumpy.com/): the app itself, with how it works, its limits and an FAQ
+- [How bumpy was your flight?](https://howbumpy.com/bumpy-flight/): a guide to measuring a flight with your phone (where to put it, what the reading means), the FAA's four turbulence grades quoted from its Aeronautical Information Manual (with no official conversion from a phone reading to them), what causes turbulence, and why seats over the wing usually feel smoothest
 
 ## Related
 
