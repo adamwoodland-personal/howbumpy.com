@@ -8,7 +8,7 @@
 //  - Images/icons: CACHE-FIRST.
 //  - Bump CACHE on deploys that change any precached file (activate deletes
 //    every other cache version).
-const CACHE = 'hb-v6';
+const CACHE = 'hb-v7';
 // "/" and folder URLs only, never ".../index.html": since 2026-11-27 those 301 to their folder, and a cached
 // redirect cannot be served for a navigation (Chromium refuses it), which would break the offline fallback below.
 const CORE = [
